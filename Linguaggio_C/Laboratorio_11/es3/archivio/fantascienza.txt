@@ -1,0 +1,12 @@
+1951,Fondazione,Asimov,Mondadori
+1965,Dune,Herbert,Fanucci
+1968,Ma gli androidi sognano pecore elettriche?,Dick,Fanucci
+1950,Io Robot,Asimov,Mondadori
+1984,Neuromante,Gibson,Editrice Nord
+1953,Fahrenheit 451,Bradbury,Mondadori
+1962,La svastica sul sole,Dick,Fanucci
+1952,Fondazione e Impero,Asimov,Mondadori
+1979,Guida galattica per gli autostoppisti,Adams,Mondadori
+1989,Hyperion,Simmons,Fanucci
+1969,Ubik,Dick,Fanucci
+1953,Seconda Fondazione,Asimov,Mondadori

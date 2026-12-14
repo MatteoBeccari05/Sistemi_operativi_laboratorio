@@ -1,0 +1,10 @@
+VM-126,contabilità,x1.large,operativa
+VM-127,contabilità,t3.medium,inattiva
+VM-128,ecommerce,m5.xlarge,operativa
+VM-129,contabilità,x1.large,operativa
+VM-130,ecommerce,c5.large,operativa
+VM-131,logistica,t3.small,inattiva
+VM-132,contabilità,m5.large,operativa
+VM-133,ecommerce,m5.xlarge,inattiva
+VM-134,logistica,t3.medium,operativa
+VM-135,hr,t3.micro,inattiva
