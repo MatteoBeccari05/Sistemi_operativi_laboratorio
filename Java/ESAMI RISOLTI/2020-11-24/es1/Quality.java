@@ -1,4 +1,3 @@
-import java.io.DataInputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.PipedInputStream;
@@ -7,14 +6,14 @@ import java.util.concurrent.atomic.AtomicBoolean;
 public class Quality extends Thread{
 
     private PipedInputStream pis = null;
-    private AtomicBoolean isRunning = new AtomicBoolean(false);
+    private AtomicBoolean attivo = new AtomicBoolean(false);
 
     public Quality(PipedInputStream pis) {
         this.pis = pis;
     }
     
     public void run() {
-        isRunning.set(true);
+        attivo.set(true);
 
         // leggo i dati dal thread Machine
         ObjectInputStream ois = null;
@@ -26,7 +25,7 @@ public class Quality extends Thread{
         }
 
 
-        while(isRunning.get()) {
+        while(attivo.get()) {
             try {
                 Message m = (Message)ois.readObject();
                 
@@ -45,6 +44,6 @@ public class Quality extends Thread{
     }
 
     public void termina() {
-        isRunning.set(false);
+        attivo.set(false);
     }
 }
